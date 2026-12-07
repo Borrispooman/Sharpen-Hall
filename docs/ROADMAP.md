@@ -18,17 +18,17 @@ Status: In progress
 
 Objective: Establish the foundations of Sharpen Hall.
 
-- [ ] Create GitHub repository.
-- [ ] Configure .gitignore.
-- [ ] Clone repository locally.
-- [ ] Establish product documentation.
-- [ ] Establish founding principles.
-- [ ] Establish preliminary technical architecture.
-- [ ] Establish development roadmap.
-- [ ] Configure local development environment.
-- [ ] Initialise Next.js with TypeScript.
-- [ ] Verify local application startup.
-- [ ] Create initial stable commit.
+- [x ] Create GitHub repository.
+- [x ] Configure .gitignore.
+- [x ] Clone repository locally.
+- [x ] Establish product documentation.
+- [x ] Establish founding principles.
+- [x ] Establish preliminary technical architecture.
+- [x ] Establish development roadmap.
+- [x ] Configure local development environment.
+- [x ] Initialise Next.js with TypeScript.
+- [x ] Verify local application startup.
+- [x ] Create initial stable commit.
 
 Completion criteria:
 

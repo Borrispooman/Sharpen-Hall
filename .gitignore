@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+
+
+# Next.js generated TypeScript declarations
+next-env.d.ts
+
+# macOS system files
+.DS_Store
+
+# Vercel local configuration
+.vercel/
